@@ -1,14 +1,10 @@
 <div align="center">
 
-<br/>
-
 <a href="https://linktr.ee/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/linktree/39E09B" width="28" height="28" alt="Linktree" title="Linktree" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://youtube.com/@jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="28" height="28" alt="YouTube" title="YouTube" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://t.me/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="28" height="28" alt="Telegram" title="Telegram" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="28" height="28" alt="X" title="X (Twitter)" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://instagram.com/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" title="Instagram" /></a>
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jerseydrush/jerseydrush/output/github-contribution-grid-snake-dark.svg" />

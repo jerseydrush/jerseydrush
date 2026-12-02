@@ -2,21 +2,11 @@
 
 <br/>
 
-<a href="https://linktr.ee/jerseydrush">
-  <img src="https://img.shields.io/badge/Linktree-jerseydrush-39E09B?style=for-the-badge&logo=linktree&logoColor=white" height="32" alt="Linktree" />
-</a>
-<a href="https://youtube.com/@realjerseydrush">
-  <img src="https://img.shields.io/badge/YouTube-@realjerseydrush-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="32" alt="YouTube" />
-</a>
-<a href="https://t.me/jerseydrush">
-  <img src="https://img.shields.io/badge/Telegram-@jerseydrush-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="32" alt="Telegram" />
-</a>
-<a href="https://x.com/jerseydrush">
-  <img src="https://img.shields.io/badge/X-@jerseydrush-000000?style=for-the-badge&logo=x&logoColor=white" height="32" alt="X" />
-</a>
-<a href="https://instagram.com/jerseydrush">
-  <img src="https://img.shields.io/badge/Instagram-@jerseydrush-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="32" alt="Instagram" />
-</a>
+<a href="https://linktr.ee/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/linktree/39E09B" width="28" height="28" alt="Linktree" title="Linktree" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://youtube.com/@jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="28" height="28" alt="YouTube" title="YouTube" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://t.me/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="28" height="28" alt="Telegram" title="Telegram" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="28" height="28" alt="X" title="X (Twitter)" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/jerseydrush" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" title="Instagram" /></a>
 
 <br/><br/>
 
@@ -42,7 +32,7 @@
 ## 🌐 Connect with me
 
 - 🔗 All links in one place: **[linktr.ee/jerseydrush](https://linktr.ee/jerseydrush)**
-- 📺 YouTube: **[@realjerseydrush](https://youtube.com/@realjerseydrush)**
+- 📺 YouTube: **[@jerseydrush](https://youtube.com/@jerseydrush)**
 - ✈️ Telegram Channel: **[@jerseydrush](https://t.me/jerseydrush)**
 - 🐦 X (Twitter): **[@jerseydrush](https://x.com/jerseydrush)**
 - 📸 Instagram: **[@jerseydrush](https://instagram.com/jerseydrush)**

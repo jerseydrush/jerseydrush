@@ -21,7 +21,7 @@
 - 🔭 Currently working on: **Bots, utilities, web & custom wikis**
 - 🌱 Learning & exploring: **Python, HTML/CSS/JS, graphic design & web dev**
 - 👯 Open to collaborations with developers and creators
-- 🥅 2026 Goals: **Ship more & build cool stuff!!**
+- 🥅 2027 Goals: **Ship more & build cool stuff!!**
 
 <br/>
 

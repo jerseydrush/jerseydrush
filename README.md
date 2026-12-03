@@ -38,6 +38,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jerseydrush&show_icons=true&theme=dark" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerseydrush&layout=compact&theme=dark" height="165" alt="Top Languages" />
+  <img src="https://githubusercontent.com" height="165" alt="Stats" />
+  <img src="https://githubusercontent.com" height="165" alt="Languages" />
 </div>
+

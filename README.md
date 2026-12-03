@@ -38,7 +38,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://githubusercontent.com" height="165" alt="Stats" />
-  <img src="https://githubusercontent.com" height="165" alt="Languages" />
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" height="165" alt="Stats" />
+  <img src="./profile-summary-card-output/transparent/1-repos-per-language.svg" height="165" alt="Languages" />
 </div>
+
 
